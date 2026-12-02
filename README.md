@@ -14,6 +14,7 @@
 - 💬 Ask me about **Automation, Functional Testing**
 
 - 📫 How to reach me **shubhammishra490@gmail.com**
+- 📌 Open to QA Automation Engineer, Senior Test Engineer, and SDET II/III opportunities.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
