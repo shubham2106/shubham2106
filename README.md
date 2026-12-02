@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **AI Testing**
 
-- 👨‍💻 All of my projects are available at (github.com/shubham2106)
+- 👨‍💻 All of my projects are available at <a href="https://github.com/shubham2106"><img src="https://github-profile-trophy.vercel.app/?username=shubham2106" alt="shubham2106" /></a>
 
 - 💬 Ask me about **Automation, Functional Testing**
 
