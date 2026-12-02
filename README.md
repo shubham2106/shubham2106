@@ -1,15 +1,15 @@
 <h1 align="center">Hi 👋, I'm Shubham Mishra</h1>
 <h3 align="center">QA Automation Engineer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shubham2106&label=Profile%20views&color=0e75b6&style=flat" alt="shubham2106" /> </p>
+<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=shubham2106&label=Profile%20views&color=0e75b6&style=flat" alt="shubham2106" /> </p>
 
-<p align="left"> <a href="https://github.com/shubham2106"><img src="https://github-profile-trophy.vercel.app/?username=shubham2106" alt="shubham2106" /></a> </p>
+<p align="left"> <a href="https://github.com/shubham2106"><img src="https://github-profile-trophy.vercel.app/?username=shubham2106" alt="shubham2106" /></a> </p> -->
 
 - 🔭 I’m currently working on **API Testing with Playwright and JS**
 
 - 🌱 I’m currently learning **AI Testing**
 
-- 👨‍💻 All of my projects are available at [github.com/shubham2106](github.com/shubham2106)
+- 👨‍💻 All of my projects are available at (github.com/shubham2106)
 
 - 💬 Ask me about **Automation, Functional Testing**
 
